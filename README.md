@@ -47,10 +47,10 @@ More case studies, including apps built at work (live streaming, insurance, AI):
 ## ✍️ Latest from my blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Maharashtra FDA Is Cracking Down on Gym Supplements. Here&#39;s How to Check Your Protein Tub &lpar;and Eat Protein First&rpar;](https://techtiten.com/blog/gym-supplement-crackdown-check-protein-powder-india)
+- [A Water Tracker Widget on Your Home Screen: Drink More, Walk More, Think Less &lpar;FitPrep Widgets&rpar;](https://techtiten.com/blog/water-tracker-widget-home-screen-fitprep)
 - [Cursor Is Now Grok Build. Here&#39;s Why Your Repo Shouldn&#39;t Care Which AI Agent You Use](https://techtiten.com/blog/cursor-grok-build-agent-portable-repo)
 - [HYROX Just Hit Gujarat. Here&#39;s How to Fuel HYROX Training on Indian Food](https://techtiten.com/blog/hyrox-training-diet-indian-food)
-- [How to Split Goa Trip Expenses with Friends &lpar;Without the WhatsApp Chaos&rpar;](https://techtiten.com/blog/split-goa-trip-expenses-with-friends)
-- [Expo Just Gave AI Agents Their Own iPhone in the Cloud. Here&#39;s What It Means for Solo App Makers](https://techtiten.com/blog/expo-cloud-simulators-ai-agents)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🛠 Tech stack
