@@ -47,10 +47,10 @@ More case studies, including apps built at work (live streaming, insurance, AI):
 ## ✍️ Latest from my blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Strava&#39;s 2026 Report: India Doubled Its Strength Training and Trains at 6 AM. Here&#39;s What to Eat Before and After](https://techtiten.com/blog/strava-2026-india-strength-training-morning-gym-food)
 - [Force Update in Expo Apps: The Simple, Safe Way &lpar;Without Locking Users Out&rpar;](https://techtiten.com/blog/force-update-expo-app)
 - [GitHub&#39;s Copilot Fusion Tries the Cheap Model First. Here&#39;s How I Use the Same Trick in My Apps](https://techtiten.com/blog/copilot-fusion-cheap-model-first-ai-costs-indie-apps)
 - [Maharashtra FDA Is Cracking Down on Gym Supplements. Here&#39;s How to Check Your Protein Tub &lpar;and Eat Protein First&rpar;](https://techtiten.com/blog/gym-supplement-crackdown-check-protein-powder-india)
-- [A Water Tracker Widget on Your Home Screen: Drink More, Walk More, Think Less &lpar;FitPrep Widgets&rpar;](https://techtiten.com/blog/water-tracker-widget-home-screen-fitprep)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🛠 Tech stack
