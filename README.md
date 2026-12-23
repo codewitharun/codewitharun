@@ -47,10 +47,10 @@ More case studies, including apps built at work (live streaming, insurance, AI):
 ## ✍️ Latest from my blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Expo SDK 59 Beta Brings Free On-Device AI. Here&#39;s What Changes for Your React Native App](https://techtiten.com/blog/expo-sdk-59-beta-on-device-ai)
 - [Planning 75 Hard for 2027? Try This Indian 75 Soft Challenge Instead &lpar;Diet Plan Included&rpar;](https://techtiten.com/blog/75-soft-challenge-indian-diet-plan)
 - [How to Split Rent with Flatmates &lpar;and Bills in a PG&rpar; Without Awkward Money Talks](https://techtiten.com/blog/split-rent-with-flatmates-pg-bills)
 - [6.7 Million New Apps Are Coming in 2027. Here&#39;s How a Small App Can Still Stand Out](https://techtiten.com/blog/6-7-million-new-apps-2027-how-small-apps-stand-out)
-- [Strava&#39;s 2026 Report: India Doubled Its Strength Training and Trains at 6 AM. Here&#39;s What to Eat Before and After](https://techtiten.com/blog/strava-2026-india-strength-training-morning-gym-food)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🛠 Tech stack
