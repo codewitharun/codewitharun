@@ -47,10 +47,10 @@ More case studies, including apps built at work (live streaming, insurance, AI):
 ## ✍️ Latest from my blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Local Notifications vs Push Notifications in Expo: A No-Confusion Guide](https://techtiten.com/blog/expo-local-notifications-vs-push-notifications)
 - [OpenAI&#39;s GPT-Ada Built a JavaScript Engine in Two Days. The Real Lesson for Solo App Makers Is the Spec](https://techtiten.com/blog/gpt-ada-javascript-engine-spec-tests-lesson)
 - [Protein Orders Jumped Nearly 50% on Instamart in 2026. Here&#39;s a Smarter High-Protein Grocery List for India](https://techtiten.com/blog/high-protein-grocery-list-india)
 - [High-Protein Indian Diet on a Budget: A Gym Diet Plan for Hostel and PG Life](https://techtiten.com/blog/high-protein-indian-diet-on-a-budget)
-- [Expo SDK 59 Beta Brings Free On-Device AI. Here&#39;s What Changes for Your React Native App](https://techtiten.com/blog/expo-sdk-59-beta-on-device-ai)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🛠 Tech stack
